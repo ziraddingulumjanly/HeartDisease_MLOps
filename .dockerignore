@@ -1,0 +1,16 @@
+.git
+.github
+.pytest_cache
+.ruff_cache
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints
+data/*.csv
+reports/*
+!reports/.gitkeep
+!reports/figures/.gitkeep
+models/*.joblib
+models/*.pkl
