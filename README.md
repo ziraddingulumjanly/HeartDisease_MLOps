@@ -6,6 +6,7 @@ The modelling objective is **screening-style risk prediction**, not diagnosis. B
 
 [See Notebook Version](https://github.com/ziraddingulumjanly/ML-projects/blob/main/Classification/project_BRFSS_Heart_Disease.ipynb)
 
+![Cover Image](cover.png)
 
 ## Local setup
 
